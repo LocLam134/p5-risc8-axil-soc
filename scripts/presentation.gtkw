@@ -1,0 +1,23 @@
+[timestart] 0
+[size] 1440 460
+[pos] -1 -1
+*-25.500000 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 0
+[signals_width] 150
+[sst_expanded] 0
+[hier_max_level] 1
+@28
+tb_soc.clk
+tb_soc.rst_n
+tb_soc.timer_irq
+tb_soc.dut.u_timer.u_timer.pwm_en
+tb_soc.pwm_out
+tb_soc.uart_tx
+tb_soc.uart_rx
+tb_soc.dut.u_bridge.hit_uart
+tb_soc.dut.psel_uart
+tb_soc.dut.u_bridge.hit_gpio
+tb_soc.dut.psel_gpio
+tb_soc.dut.u_adc.u_regs.u_bcd.start
+tb_soc.adc_sample
+tb_soc.adc_cmp

@@ -1,0 +1,25 @@
+# Build, simulation & synthesis artifacts
+sim/
+results/
+reports/
+lib/
+scripts/signoff_summary
+*.vcd
+*.out
+*.log
+
+# Ignore heavy intermediate LibreLane step folders, keep final GDSII & signoff metrics
+runs/*
+!runs/run_100mhz/
+runs/run_100mhz/*
+!runs/run_100mhz/final/
+runs/run_100mhz/final/*
+!runs/run_100mhz/final/gds/
+!runs/run_100mhz/final/gds/risc8_soc_top.gds
+!runs/run_100mhz/final/metrics.json
+
+!runs/run_200mhz/
+runs/run_200mhz/*
+!runs/run_200mhz/final/
+runs/run_200mhz/final/*
+!runs/run_200mhz/final/metrics.json
