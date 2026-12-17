@@ -83,6 +83,9 @@ make lec
 # 5. View 100 MHz multi-corner signoff summary
 ./scripts/signoff_summary runs/run_100mhz
 
+---
+
+
 ## 👨‍💻 Author
 - **Name:** Lam Duy Loc
 - **Student ID:** SE190907
