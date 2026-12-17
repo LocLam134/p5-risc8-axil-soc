@@ -82,13 +82,12 @@ make lec
 
 # 5. View 100 MHz multi-corner signoff summary
 ./scripts/signoff_summary runs/run_100mhz
+```
 
+## Author
 
-
-
-##  Author
 - **Name:** Lam Duy Loc
 - **Student ID:** SE190907
-- **Specialization:** Semiconductor & Integrated Circuit Design — FPT University
-- GitHub: https://github.com/LocLam134
-- Email: loc.slh11357@gmail.com
+- **Specialization:** Semiconductor & Integrated Circuit Design, FPT University
+- **GitHub:** [LocLam134](https://github.com/LocLam134)
+- **Email:** loc.slh11357@gmail.com
