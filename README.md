@@ -86,7 +86,7 @@ make lec
 
 
 
-## 5. Author
+##  Author
 - **Name:** Lam Duy Loc
 - **Student ID:** SE190907
 - **Specialization:** Semiconductor & Integrated Circuit Design — FPT University
